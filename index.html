@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>ReYohoho Player</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="manifest" href="manifest.json">
+
+</head>
+<body>
+
+<div class="app">
+
+    <header class="header">
+
+        <div class="logo">
+            ReYohoho
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Поиск сериалов..."
+            >
+
+            <button id="searchBtn">
+                Поиск
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <h1>
+                Онлайн просмотр сериалов
+            </h1>
+
+            <p>
+                Быстрый поиск и просмотр через ReYohoho
+            </p>
+
+        </section>
+
+        <section id="results" class="results"></section>
+
+        <section class="player-section">
+
+            <div class="player-top">
+
+                <h2 id="playerTitle">
+                    Плеер
+                </h2>
+
+                <button id="fullscreenBtn">
+                    Fullscreen
+                </button>
+
+            </div>
+
+            <iframe
+                id="player"
+                allowfullscreen
+                frameborder="0"
+            ></iframe>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
